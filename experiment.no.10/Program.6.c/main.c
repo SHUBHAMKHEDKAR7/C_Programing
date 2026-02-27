@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+int main() {
+    int arr[5] = {10, 20, 30, 40, 50}; 
+    int *ptr = arr; 
+    int sum = 0;    
+
+    for (int i = 0; i < 5; i++) {
+        sum += *(ptr + i);
+    }
+
+    printf("The sum of array elements is: %d\n", sum);
+
+    return 0;
+}
